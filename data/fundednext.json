@@ -1,7 +1,7 @@
 {
-  "accounts_k": 693.6,
-  "checked_at": "2026-11-23",
+  "accounts_k": 706.4,
+  "checked_at": "2026-11-30",
   "countries": 170.0,
-  "rewards_musd": 423.2,
+  "rewards_musd": 430.0,
   "source": "https://api.fundednext.com/api/landing-page-metrics ; https://fundednext.com/"
 }
